@@ -1,0 +1,20 @@
+{
+  "name": "pymilvus",
+  "package": "pymilvus",
+  "version": "1.0.0",
+  "title": "مكتبة pymilvus — قاعدة متجهات ميلفوس للغة APL",
+  "description": "قاعدة متجهات ميلفوس. كلمات عربية للغة APL تلف حزمة pymilvus.",
+  "entry": "pymilvus_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pymilvus"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pymilvus"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pymilvus"
+}
